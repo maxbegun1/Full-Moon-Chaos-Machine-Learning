@@ -41,4 +41,4 @@ The [collection scripts](collection/) are only needed to rebuild the dataset. Fr
 
 [FullMoonFinalFolder.zip](FullMoonFinalFolder.zip) preserves the submitted files, including the full notebook with its experimental appendix, editable report and AI usage documentation. The [initial proposal](docs/proposal.pdf) describes an earlier classification idea. The final analysis predicts complaint counts.
 
-Max Begun, Akshay Chebiyam and Samy Kuang · GSB 5544 · December 2026
+Max Begun, et al · GSB 5544 · December 2026
