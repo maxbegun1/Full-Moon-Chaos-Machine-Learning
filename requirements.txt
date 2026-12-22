@@ -1,0 +1,10 @@
+jupyterlab
+numpy
+pandas
+scipy
+matplotlib
+scikit-learn
+statsmodels
+requests
+beautifulsoup4
+tzdata

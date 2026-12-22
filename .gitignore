@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
+analysis/rf_charts/
+analysis/full_moon_2025_*.csv
+moon_cache_*.json
+moon_query_results.json
+moon_weather.json
+moon_checkpoint.json
